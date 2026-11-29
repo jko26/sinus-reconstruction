@@ -1,9 +1,5 @@
 # Sinus reconstruction
 
-Sparse COLMAP poses, then a dense mesh, for tool-free endoscopic clips. One scope calibration is shared by every clip shot with that scope at that resolution.
-
-Clips of a few hundred frames are the normal input. Frames are used in full unless a clip has more than 1000 images. Fast camera motion is the thing that breaks a clip: sequential matching looks at 50 neighboring frames, and a quick sweep can fail to match or split into several models. Keep every frame. A slower pass over the same anatomy is more reliable than thinning a fast one.
-
 ## What you need installed
 
 - Python packages in `requirements.txt`
